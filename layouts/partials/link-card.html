@@ -1,0 +1,19 @@
+{{/* layouts/partials/link-card.html — overrides the theme's: icons come from
+     layouts/partials/icons/ (like socials) instead of Font Awesome classes. */}}
+{{ with .Params.links }}
+<div class="link-cards flex flex-col gap-3 mb-8">
+  {{ range . }}
+    {{- $icon := printf "icons/%s.html" .svg }}
+    {{- if not (templates.Exists (printf "partials/%s" $icon)) }}
+      {{- errorf "links: %q has no icon partial layouts/partials/%s" .url $icon }}
+    {{- end }}
+    <a href="{{ .url }}" class="link-card flex items-center gap-4 px-4 py-3" target="_blank" rel="noopener">
+      <span class="text-xl shrink-0">{{ partial $icon }}</span>
+      <span class="min-w-0">
+        <span class="block font-medium">{{ .title }}</span>
+        {{ with .description }}<span class="block text-sm opacity-70">{{ . }}</span>{{ end }}
+      </span>
+    </a>
+  {{ end }}
+</div>
+{{ end }}

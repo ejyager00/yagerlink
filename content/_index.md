@@ -37,14 +37,13 @@ sameAs:
 
 # You can add as many links as you want!
 
-# Link cards
-# NOTE: link-card.html (theme) renders `icon` as a Font Awesome <i> class, but Font Awesome
-# is no longer loaded. Before enabling, override it to use layouts/partials/icons/ like profile.html.
-# links:
-#   - href: "https://orcid.org/0000-0002-3691-7801"
-#     icon: "fab fa-orcid"
-#     title: "ORCID"
-#     description: "See my research projects"
+# Link cards: shown under the social icons, for links an icon alone wouldn't explain
+links:
+  # svg: name of an icon partial in layouts/partials/icons/
+  - url: "https://books.yager.me"
+    svg: "book-open"
+    title: "Home Library"
+    description: "My girlfriend's and my shared library tracker"
 
 # NOTE: spotify-playlist.html (theme) uses a Font Awesome icon (fa-spotify), which is no longer
 # loaded. Before enabling, override it with an SVG partial from layouts/partials/icons/.

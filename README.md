@@ -29,6 +29,7 @@ Page content lives in `content/_index.md`:
 | `description` | Subtitle on the page |
 | `seoDescription` | Search results and link previews (falls back to `description`) |
 | `socials` | Icon links: `url`, `svg` (icon in `layouts/partials/icons/`), `label`; `sameAs: false` keeps one out of the structured data |
+| `links` | Cards under the icons, for links an icon alone wouldn't explain: `url`, `svg`, `title`, optional `description` |
 | `sameAs` | Extra profiles for structured data only (not shown) |
 
 Site options in `hugo.toml`: `params.background` is one of `bubbles`,

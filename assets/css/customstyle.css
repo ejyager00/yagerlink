@@ -78,3 +78,18 @@ body {
     min-height: 100vh;
     min-height: 100dvh;
 }
+
+/* Link cards (layouts/partials/link-card.html): quieter than the theme's
+   default so they sit under the social icons without competing with them */
+.link-cards .link-card {
+    background: rgba(255, 255, 255, 0.06);
+}
+.link-cards .link-card:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+.link-cards .link-card:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.6);
+    outline-offset: 2px;
+}
