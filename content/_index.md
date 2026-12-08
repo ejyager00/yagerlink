@@ -36,14 +36,14 @@ sameAs:
 # Link cards: shown under the social icons, for links an icon alone wouldn't explain
 links:
   # svg: name of an icon partial in layouts/partials/icons/
-  - url: "https://books.yager.me"
-    svg: "book-open"
-    title: "Home Library"
-    description: "My girlfriend's and my shared library tracker"
   - url: "https://git.yager.me/explore"
     svg: "forgejo"
     title: "Git Server"
     description: "My self-hosted Forgejo instance"
+  - url: "https://books.yager.me"
+    svg: "book-open"
+    title: "Home Library"
+    description: "My girlfriend's and my shared library tracker"
 
 # NOTE: spotify-playlist.html (theme) uses a Font Awesome icon (fa-spotify), which is no longer
 # loaded. Before enabling, override it with an SVG partial from layouts/partials/icons/.
