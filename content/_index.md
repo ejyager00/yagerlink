@@ -11,10 +11,6 @@ socials:
   - url: "https://github.com/ejyager00"
     svg: "github"
     label: "GitHub"
-  - url: "https://git.yager.me/explore"
-    svg: "forgejo"
-    label: "Forgejo"
-    sameAs: false         # a site index, not a profile; omit from structured data
   - url: "https://linkedin.com/in/eric-yager"
     svg: "linkedin"
     label: "LinkedIn"
@@ -44,6 +40,10 @@ links:
     svg: "book-open"
     title: "Home Library"
     description: "My girlfriend's and my shared library tracker"
+  - url: "https://git.yager.me/explore"
+    svg: "forgejo"
+    title: "Git Server"
+    description: "My self-hosted Forgejo instance"
 
 # NOTE: spotify-playlist.html (theme) uses a Font Awesome icon (fa-spotify), which is no longer
 # loaded. Before enabling, override it with an SVG partial from layouts/partials/icons/.
